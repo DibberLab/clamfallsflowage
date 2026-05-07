@@ -11,3 +11,5 @@ wp-content/ai1wm-backups/
 wp-content/uploads/
 wp-content/cache/
 wp-content/upgrade/
+wp-content/plugins/all-in-one-wp-migration/storage/.htaccess
+wp-content/plugins/all-in-one-wp-migration/storage/web.config
